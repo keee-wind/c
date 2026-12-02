@@ -12,6 +12,26 @@ build/
 cmake-build-*/
 out/
 
+# Visual Studio 构建产物与缓存
+.vs/
+Debug/
+Release/
+x64/
+x86/
+ipch/
+*.ipch
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.vsidx
+*.recipe
+*.exp
+*.suo
+*.sdf
+*.VC.db
+*.VC.VC.opendb
+
 # IDE / 编辑器
 .vscode/
 .idea/
